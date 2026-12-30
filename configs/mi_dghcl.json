@@ -1,0 +1,21 @@
+{
+  "architecture": "mi_dghcl_source",
+  "blocks": 2,
+  "width": 32,
+  "state": 16,
+  "projection": 16,
+  "d_conv": 4,
+  "expand": 2,
+  "temperature": 0.1,
+  "max_domains": 20,
+  "clip_norm": 5.0,
+  "filter_order": 4,
+  "stop_attenuation": 30,
+  "ea_floor": 0.000001,
+  "bands": [[4, 8], [8, 12], [12, 16], [16, 20], [20, 24], [24, 28], [28, 32], [32, 36], [36, 40]],
+  "datasets": {
+    "bcic2a": {"slices": 12, "alignment": 1.0, "contrast": 0.1, "curvature": 0.1},
+    "openbmi": {"slices": 16, "alignment": 0.1, "contrast": 0.01, "curvature": 0.1},
+    "ma2020": {"slices": 16, "alignment": 0.1, "contrast": 0.01, "curvature": 0.1}
+  }
+}

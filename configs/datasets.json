@@ -1,0 +1,38 @@
+{
+  "bcic2a": {
+    "root": "bciciv2a",
+    "subjects": 9,
+    "labels": [
+      "left_hand",
+      "right_hand",
+      "feet",
+      "tongue"
+    ],
+    "channels": 22,
+    "hz": 250,
+    "units": "uV"
+  },
+  "openbmi": {
+    "root": "DPEEG-openbmi_mi-data",
+    "subjects": 54,
+    "labels": [
+      "right_hand",
+      "left_hand"
+    ],
+    "channels": 62,
+    "hz": 250,
+    "units": "uV"
+  },
+  "ma2020": {
+    "root": "HeHuiguang",
+    "subjects": 25,
+    "labels": [
+      "right_hand",
+      "right_elbow",
+      "rest"
+    ],
+    "channels": 62,
+    "hz": 200,
+    "units": "uV"
+  }
+}
